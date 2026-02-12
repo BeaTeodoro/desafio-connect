@@ -1,0 +1,174 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.card img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 5px solid #3a6d4b;
+  border-radius: 50%;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.content h1 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color:  #000000;
+}
+
+.content h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #278733;
+  font-weight: 500;
+}
+
+.content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color:  #000000;
+}
+
+.infoList {
+  display: inline-flex;
+  gap: 20px;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin: 10px 0;
+  list-style: none;
+}
+
+
+.infoList li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color:  #000000;
+  line-height: 1;
+}
+
+.infoList svg {
+  font-size: 12px;
+  color: #000000;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  background-color: #d4f5d6;
+  color: #278733;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .infoList {
+    justify-content: center;
+  }
+
+  .tags {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .content h1 {
+    font-size: 22px;
+  }
+
+  .content p {
+    font-size: 14px;
+  }
+
+  .infoList {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+/* Smartwatch */
+@media (max-width: 320px) {
+  .main {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .card img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .content h1 {
+    font-size: 18px;
+  }
+
+  .content h2 {
+    font-size: 14px;
+  }
+
+  .content p {
+    font-size: 12px;
+  }
+
+  .infoList li {
+    font-size: 12px;
+  }
+
+  .tags li {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}

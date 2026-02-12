@@ -1,0 +1,211 @@
+.main {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  padding: 0 20px;
+
+  img {
+    flex: 1;
+    display: block;
+    max-width: 100%;
+    min-width: 0;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+
+  h1 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 700;
+    font-size: 90px;
+    color: #205691;
+    max-width: 45rem;
+  }
+
+  p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    color: #205691;
+    max-width: 45rem;
+  }
+
+  button {
+    max-width: 332px;
+    padding: 10px;
+    color: #FAFAFA;
+    background-color: #FD7267;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+  }
+
+  .infoDados {
+    display: flex;
+    gap: 40px;
+
+    article {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      h2 {
+        font-family: 'Source Sans 3', sans-serif;
+        font-weight: 700;
+        font-size: 50px;
+        color: #205691;
+      }
+
+      h3 {
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #205691;
+      }
+    }
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+
+    img {
+      width: 100%;
+      max-width: 522px;
+      margin-top: 20px;
+    }
+  }
+
+  .info {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+
+    h1 {
+      font-size: 50px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    button {
+      font-size: 20px;
+      margin: 20px 0;
+    }
+
+    .infoDados {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .infoDados article {
+      width: 120px;
+      gap: 20px;
+
+      h2 {
+        font-size: 30px;
+      }
+
+      h3 {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .main {
+    padding: 20px 16px;
+  }
+
+  .info {
+    gap: 20px;
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: 15px;
+      max-width: 100%;
+    }
+
+    button {
+      width: 100%;
+      max-width: 280px;
+      font-size: 18px;
+    }
+
+    .infoDados {
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .infoDados article {
+      width: 100px;
+
+      h2 {
+        font-size: 24px;
+      }
+
+      h3 {
+        font-size: 13px;
+      }
+    }
+  }
+}
+
+/* Smartwatch */
+@media (max-width: 320px) {
+  .main {
+    padding: 16px 10px;
+  }
+
+  .info {
+    h1 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+
+    button {
+      width: 100%;
+      font-size: 16px;
+      padding: 8px;
+    }
+
+    .infoDados {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .infoDados article {
+      width: 100%;
+
+      h2 {
+        font-size: 20px;
+      }
+
+      h3 {
+        font-size: 12px;
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+  gap: 40px;
+
+  h1{
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 60px;
+    font-weight: bold;
+    color: #205691;
+  }
+
+  section {
+    display: flex;
+    justify-content: space-around;
+    column-gap: 5px;
+    width: 100%;
+
+    article {
+      display: flex;
+      flex: 1;
+      justify-content: space-around;
+      padding: 0 20px;
+    }
+
+    article:not(:last-child) {
+      border-right: 1px solid #CBCBCB;
+    }
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main {
+    min-height: 100vh;
+
+    h1{
+      font-size: 40px;
+    }
+
+    section {
+      flex-wrap: wrap;
+      gap: 10px;
+
+      article {
+        min-width: 252px;
+      }
+
+      article:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #CBCBCB;
+        padding-bottom: 20px;
+      }
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .main {
+    min-height: 100vh;
+
+    h1{
+      font-size: 30px;
+    }
+
+    section {
+      flex-direction: column;
+      align-items: center;
+
+      article {
+        width: 100%;
+        max-width: 357px;
+      }
+
+      article:not(:last-child) {
+        border-bottom: 1px solid #CBCBCB;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    height: auto; 
+    padding: 20px 16px;
+    gap: 20px;
+
+    h1 {
+      font-size: 24px;
+      text-align: center;
+    }
+
+    section {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+
+      article {
+        width: 100%;
+        max-width: 320px;
+      }
+
+      article:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #CBCBCB;
+        padding-bottom: 16px;
+      }
+    }
+  }
+}
+
+/* Smartwatch */
+@media (max-width: 320px) {
+  .main {
+    height: auto;
+    padding: 16px 10px;
+    gap: 16px;
+
+    h1 {
+      font-size: 18px;
+      line-height: 1.2;
+    }
+
+    section {
+      gap: 16px;
+
+      article {
+        max-width: 100%;
+      }
+
+      article:not(:last-child) {
+        padding-bottom: 12px;
+      }
+    }
+  }
+}

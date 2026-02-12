@@ -1,0 +1,112 @@
+.article{
+  max-width: 357px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  h2 {
+    text-align: center;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #122F97;
+  }
+
+  p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #122F97;
+    text-align: center;
+  };
+
+  button {
+    width: 200px;
+    height: 50px;
+    background-color: #205691;
+    color: white;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+.article img {
+  width: 100%;
+  min-width: 0;
+  border-radius: 12px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .article {
+    
+    h2 {
+      font-size: 25px;
+    }
+    
+    button {
+      width: 150px;
+      font-size: 20px;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .article {
+    max-width: 100%;
+    height: auto; 
+    padding: 0 16px;
+    gap: 16px;
+
+    h2 {
+      font-size: 20px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      max-width: 200px;
+      height: 45px;
+      font-size: 18px;
+    }
+  }
+}
+
+/* Smartwatch */
+@media (max-width: 320px) {
+  .article {
+    max-width: 100%;
+    height: auto;
+    padding: 0 10px;
+    gap: 12px;
+
+    h2 {
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 12px;
+    }
+
+    button {
+      width: 100%;
+      height: 38px;
+      font-size: 14px;
+      border-radius: 6px;
+    }
+  }
+
+  .article img {
+    border-radius: 8px;
+  }
+}

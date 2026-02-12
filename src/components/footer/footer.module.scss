@@ -1,0 +1,80 @@
+.footer {
+  background-color: #e3eff1;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer p {
+  flex: 1;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #000;
+}
+
+.social {
+  display: flex;
+  gap: 12px;
+}
+
+.social a {
+  color: #205691;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.social a:hover {
+  color: #123c69;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer p {
+    order: 2;
+    margin-top: 8px;
+  }
+
+  .social {
+    order: 1;
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer p {
+    order: 2;
+  }
+
+  .social {
+    order: 1;
+    justify-content: center;
+  }
+}
+
+/* Smartwatch */
+@media (max-width: 320px) {
+  .footer p {
+    font-size: 11px;
+  }
+
+  .social a {
+    font-size: 16px;
+  }
+}

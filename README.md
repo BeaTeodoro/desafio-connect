@@ -1,16 +1,136 @@
-# React + Vite
+# 🌍 CONNECT – Plataforma de Conexão Social
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Plataforma front-end desenvolvida em **React.js** com foco em conectar projetos sociais, voluntários e apoiadores por meio de uma experiência moderna, responsiva e acessível.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Objetivo do Projeto
 
-## React Compiler
+Desenvolver uma aplicação SPA (Single Page Application) capaz de:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Dar visibilidade a projetos sociais  
+- Incentivar doações e voluntariado  
+- Facilitar a navegação entre diferentes áreas da plataforma  
+- Transmitir confiança, empatia e profissionalismo através do design  
 
-## Expanding the ESLint configuration
+Este projeto foi desenvolvido como desafio final de Front-End, aplicando boas práticas de organização, componentização e responsividade.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- React.js  
+- React Router DOM  
+- SCSS (CSS Modules)  
+- SweetAlert2  
+- Vite  
+
+---
+
+## 🧠 Arquitetura do Projeto
+
+Estrutura organizada de forma modular e escalável:
+
+src/
+ ├── assets/
+ │   ├── icones/
+ │   └── imagens/
+ │
+ ├── components/
+ │   ├── header/
+ │   ├── footer/
+ │   └── infoCard/
+ │
+ ├── pages/
+ │   ├── paginainicial/
+ │   ├── doacao/
+ │   ├── voluntariado/
+ │   ├── mentoria/
+ │   ├── eventosEP/
+ │   └── usuario/
+ │
+ ├── App.jsx
+ ├── main.jsx
+ ├── globalStyles.scss
+
+
+---
+
+## 🔄 Rotas da Aplicação
+
+| Rota | Página |
+|------|--------|
+| `/` | Página Inicial |
+| `/doacao` | Doação |
+| `/voluntariado` | Voluntariado |
+| `/mentoria` | Mentoria |
+| `/eventosEP` | Eventos & Palestras |
+| `/usuario` | Perfil do Usuário |
+
+Roteamento implementado com **React Router DOM**, centralizado no `App.jsx`.
+
+---
+
+## 🧩 Componentização
+
+### Header
+Contém navegação principal e menu do usuário com dropdown responsivo.
+
+### Footer
+Contém informações institucionais e links para redes sociais.
+
+### InfoCard
+Componente reutilizável utilizado nas páginas:
+- Doação
+- Mentoria
+- Voluntariado
+- Eventos & Palestras
+
+O botão do InfoCard exibe um toast utilizando SweetAlert2:
+
+- Se `tipo="doacao"` → "Doação realizada com sucesso"
+- Se `tipo="inscricao"` → "Inscrição realizada com sucesso"
+- Caso contrário → "Ação realizada com sucesso"
+
+## 🎨 Estilização
+
+- SCSS modular (`*.module.scss`)
+- Arquivo global: `globalStyles.scss`
+- Layout construído com Flexbox
+- Uso de media queries para responsividade
+- Organização de estilos por página e por componente
+
+---
+
+## 📱 Responsividade
+
+A aplicação foi desenvolvida para funcionar em:
+
+- Desktop
+- Tablet (768px)
+- Mobile (550px e 480px)
+- Smartwatch (320px)
+
+Foram utilizados:
+- Flexbox
+- max-width
+- vh
+- Media queries
+
+---
+
+## 📌 Funcionalidades Implementadas
+- Navegação entre páginas sem recarregamento
+- Componentização reutilizável
+- Feedback visual com Toast
+- Layout responsivo
+- Estrutura organizada em pastas
+- SCSS modular
+
+---
+
+## 👩‍💻 Desenvolvido por
+
+- Beatriz Teodoro
+
+
